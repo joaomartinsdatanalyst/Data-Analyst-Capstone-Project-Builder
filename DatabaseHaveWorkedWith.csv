@@ -1,0 +1,36 @@
+,DatabaseHaveWorkedWith,count
+0,PostgreSQL,11514
+1,MySQL,8556
+2,SQLite,7021
+3,MongoDB,5930
+4,Microsoft SQL Server,5870
+5,Redis,5814
+6,MariaDB,3994
+7,Elasticsearch,3491
+8,Dynamodb,2268
+9,Oracle,1907
+10,Cloud Firestore,1467
+11,Firebase Realtime Database,1429
+12,BigQuery,1177
+13,Supabase,1122
+14,Cosmos DB,1070
+15,H2,884
+16,Microsoft Access,802
+17,Snowflake,620
+18,InfluxDB,597
+19,Cassandra,544
+20,Neo4J,445
+21,Databricks SQL,402
+22,Clickhouse,399
+23,Solr,388
+24,IBM DB2,326
+25,DuckDB,305
+26,Couch DB,263
+27,Cockroachdb,247
+28,Firebird,206
+29,Couchbase,166
+30,Presto,124
+31,EventStoreDB,70
+32,RavenDB,68
+33,Datomic,57
+34,TiDB,43

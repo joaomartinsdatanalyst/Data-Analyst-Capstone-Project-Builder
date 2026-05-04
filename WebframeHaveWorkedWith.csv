@@ -1,0 +1,37 @@
+,WebframeHaveWorkedWith,count
+0,Node.js,9230
+1,React,8999
+2,jQuery,4810
+3,Express,4408
+4,Next.js,4399
+5,ASP.NET CORE,4319
+6,Angular,4038
+7,Vue.js,3642
+8,ASP.NET,3094
+9,Spring Boot,2916
+10,Flask,2817
+11,Django,2752
+12,WordPress,2696
+13,FastAPI,2487
+14,Laravel,2016
+15,AngularJS,1648
+16,NestJS,1569
+17,Svelte,1478
+18,Ruby on Rails,1275
+19,Blazor,1256
+20,Nuxt.js,910
+21,Htmx,815
+22,Symfony,781
+23,Astro,742
+24,Fastify,622
+25,Phoenix,567
+26,Deno,476
+27,Strapi,469
+28,Drupal,468
+29,Gatsby,455
+30,CodeIgniter,416
+31,Remix,407
+32,Solid.js,273
+33,Yii 2,245
+34,Play Framework,175
+35,Elm,133

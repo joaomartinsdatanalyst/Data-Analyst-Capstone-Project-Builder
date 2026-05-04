@@ -1,0 +1,28 @@
+,PlatformHaveWorkedWith,count
+0,Amazon Web Services (AWS),10871
+1,Microsoft Azure,6681
+2,Google Cloud,5537
+3,Cloudflare,3874
+4,Digital Ocean,3170
+5,Firebase,3025
+6,Vercel,2875
+7,Heroku,2002
+8,Netlify,1662
+9,Hetzner,1392
+10,VMware,1341
+11,Supabase,1009
+12,Managed Hosting,817
+13,"Linode, now Akamai",816
+14,OVH,779
+15,Fly.io,759
+16,Render,633
+17,OpenShift,574
+18,Oracle Cloud Infrastructure (OCI),571
+19,Vultr,437
+20,Databricks,388
+21,PythonAnywhere,346
+22,OpenStack,308
+23,IBM Cloud Or Watson,226
+24,Scaleway,216
+25,Alibaba Cloud,206
+26,Colocation,140
